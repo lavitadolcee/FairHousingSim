@@ -1,0 +1,9 @@
+# Ignore build files and VS temporary data
+/x64/
+/Debug/
+/Release/
+/.vs/
+*.exe
+*.pdb
+*.ipch
+*.obj
