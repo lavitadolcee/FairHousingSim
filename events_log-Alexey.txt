@@ -1,0 +1,72 @@
+=== EVENT LOG START ===
+Tellers: 2 | avg_interarrival=2.00 | avg_service=5.00
+
+T=6.87 min | Candidate 1 ARRIVED (service=0.90)
+T=6.87 min | Candidate 1 ARRIVED (service=0.90)
+T=6.87 min | Candidate 1 STARTS service at Teller 0
+T=7.31 min | Candidate 2 ARRIVED (service=8.74)
+T=7.31 min | Candidate 2 ARRIVED (service=8.74)
+T=7.31 min | Candidate 2 STARTS service at Teller 1
+T=8.44 min | Candidate 3 ARRIVED (service=5.01)
+T=8.44 min | Candidate 3 ARRIVED (service=5.01)
+T=8.44 min | Candidate 3 QUEUED (queue length=1)
+T=7.77 min | Candidate 1 FINISHES service.
+ -> REJECTED (Room count does not match)
+T=8.57 min | Candidate 4 ARRIVED (service=12.69)
+T=8.57 min | Candidate 4 ARRIVED (service=12.69)
+T=8.57 min | Candidate 4 STARTS service at Teller 0
+T=10.92 min | Candidate 5 ARRIVED (service=3.36)
+T=10.92 min | Candidate 5 ARRIVED (service=3.36)
+T=10.92 min | Candidate 5 QUEUED (queue length=1)
+T=12.78 min | Candidate 3 FINISHES service.
+ -> REJECTED (Price exceeds budget)
+T=13.86 min | Candidate 6 ARRIVED (service=2.56)
+T=13.86 min | Candidate 6 ARRIVED (service=2.56)
+T=13.86 min | Candidate 6 QUEUED (queue length=1)
+T=14.06 min | Candidate 7 ARRIVED (service=6.71)
+T=14.06 min | Candidate 7 ARRIVED (service=6.71)
+T=14.06 min | Candidate 7 QUEUED (queue length=2)
+T=16.05 min | Candidate 2 FINISHES service.
+ -> REJECTED (Price exceeds budget)
+T=16.05 min | Candidate 7 TAKEN from queue -> Teller 1
+T=16.14 min | Candidate 5 FINISHES service.
+ -> REJECTED (Room count does not match)
+T=18.61 min | Candidate 6 FINISHES service.
+ -> REJECTED (Room count does not match)
+T=21.26 min | Candidate 4 FINISHES service.
+ -> REJECTED (Room count does not match)
+T=22.77 min | Candidate 7 FINISHES service.
+ -> REJECTED (Room count does not match)
+
+=== Simulation End ===
+# Simulation time is measured in minutes
+
+=== Configuration ===
+Simulation Time: 60.00 minutes
+Number of Tellers: 2 min
+Avg Interval-arrival Time: 2.00 min
+Avg Service Time: 5.00 min
+Allocated: 0 | Rejected: 7 | Total: 7
+
+=== Queue Statistics ===
+Average Queue Length: 0.00
+
+=== Customer Statistics ===
+Average Wait Time in Queue: 1.08 minutes
+Maximum Wait Time in Queue: 0.00 minutes
+Average Total Time (Wait + Service): 6.48 minutes
+
+=== Teller Utilization ===
+
+=== Overall Performance ===
+Total Customers Served: 7
+Total Customers Who Waited in Queue: 5 (71.43%)
+
+=== Unmet Demand by Reason ===
+ - No apartments in city: 0
+ - Cross-city not allowed: 0
+ - Price exceeds budget: 4
+ - Room count mismatch: 10
+ - All apartments allocated: 0
+ - Tie-break lost: 0
+=== EVENT LOG END ===

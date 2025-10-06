@@ -1,0 +1,20 @@
+===== SIMULATION ISSUES REPORT =====
+
+UNALLOCATED APARTMENTS BY CITY
+---------------------------------
+- Tel Aviv: 1 unallocated
+  IDs: 103 
+- Haifa: 1 unallocated
+  IDs: 302 
+- Beer Sheva: 2 unallocated
+  IDs: 202 201 
+
+UNALLOCATED PARTICIPANTS
+------------------------
+Total: 6
+  participant_id=4, pref_city=Tel Aviv, desired_rooms=5, max_price=3000000, score=0
+  participant_id=5, pref_city=Beer Sheva, desired_rooms=4, max_price=1500000, score=0
+  participant_id=6, pref_city=Tel Aviv, desired_rooms=3, max_price=2000000, score=0
+  participant_id=8, pref_city=Tel Aviv, desired_rooms=2, max_price=1700000, score=0
+  participant_id=9, pref_city=Jerusalem, desired_rooms=3, max_price=2000000, score=0
+  participant_id=10, pref_city=Beer Sheva, desired_rooms=3, max_price=1000000, score=0

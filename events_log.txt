@@ -1,0 +1,77 @@
+=== EVENT LOG START ===
+Tellers: 2 | avg_interarrival=2.00 | avg_service=5.00
+
+T=0.08 min | Candidate 1 ARRIVED (service=4.50)
+T=0.08 min | Candidate 1 STARTS service at Teller 0
+T=1.01 min | Candidate 2 ARRIVED (service=6.68)
+T=1.01 min | Candidate 2 STARTS service at Teller 1
+T=1.08 min | Candidate 4 ARRIVED (service=17.20)
+T=1.08 min | Candidate 4 QUEUED (queue length=1)
+T=1.34 min | Candidate 5 ARRIVED (service=0.14)
+T=1.34 min | Candidate 5 QUEUED (queue length=2)
+T=1.61 min | Candidate 6 ARRIVED (service=0.67)
+T=1.61 min | Candidate 6 QUEUED (queue length=3)
+T=3.72 min | Candidate 8 ARRIVED (service=1.76)
+T=3.72 min | Candidate 8 QUEUED (queue length=4)
+T=2.63 min | Candidate 7 ARRIVED (service=7.80)
+T=2.63 min | Candidate 7 QUEUED (queue length=5)
+T=4.58 min | Candidate 1 FINISHES service.
+ -> ALLOCATED Apt #101
+T=4.58 min | Candidate 4 TAKEN from queue -> Teller 0
+T=4.66 min | Candidate 9 ARRIVED (service=3.10)
+T=4.66 min | Candidate 9 QUEUED (queue length=5)
+T=5.52 min | Candidate 10 ARRIVED (service=2.85)
+T=5.52 min | Candidate 10 QUEUED (queue length=6)
+T=7.69 min | Candidate 2 FINISHES service.
+ -> ALLOCATED Apt #102
+T=7.69 min | Candidate 5 TAKEN from queue -> Teller 1
+T=7.82 min | Candidate 5 FINISHES service.
+ -> REJECTED (Price exceeds budget)
+T=7.82 min | Candidate 6 TAKEN from queue -> Teller 1
+T=8.49 min | Candidate 6 FINISHES service.
+ -> REJECTED (All apartments are already taken)
+T=8.49 min | Candidate 8 TAKEN from queue -> Teller 1
+T=10.26 min | Candidate 8 FINISHES service.
+ -> REJECTED (All apartments are already taken)
+T=10.26 min | Candidate 7 TAKEN from queue -> Teller 1
+T=18.06 min | Candidate 7 FINISHES service.
+ -> ALLOCATED Apt #301
+T=18.06 min | Candidate 9 TAKEN from queue -> Teller 1
+T=21.15 min | Candidate 9 FINISHES service.
+ -> REJECTED (No apartments available in city)
+T=21.15 min | Candidate 10 TAKEN from queue -> Teller 1
+T=21.79 min | Candidate 4 FINISHES service.
+ -> REJECTED (Room count does not match)
+T=24.01 min | Candidate 10 FINISHES service.
+ -> REJECTED (Price exceeds budget)
+
+=== Simulation End ===
+# Simulation time is measured in minutes
+
+=== Configuration ===
+Simulation Time: 60.00 minutes
+Number of Tellers: 2
+Avg Inter-arrival Time: 2.00 min
+Avg Service Time: 5.00 min
+Allocated: 3 | Rejected: 6 | Total: 9
+
+=== Queue Statistics ===
+
+=== Customer Statistics ===
+Average Wait Time in Queue: 8.21 minutes
+Maximum Wait Time in Queue:  15.64 minutes
+Average Total Time (Wait + Service): 11.36 minutes
+
+=== Teller Utilization ===
+
+=== Overall Performance ===
+Total Customers Served: 9
+
+=== Unmet Demand by Reason ===
+ - No apartments in city: 1
+ - Cross-city not allowed: 0
+ - Price exceeds budget: 2
+ - Room count mismatch: 1
+ - All apartments allocated: 2
+ - Tie-break lost: 0
+=== EVENT LOG END ===

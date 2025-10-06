@@ -1,0 +1,10 @@
+participant_id,participant_city,apartment_id,apartment_city,rooms,price
+1,Tel Aviv,101,Tel Aviv,3,0
+2,Tel Aviv,102,Tel Aviv,2,0
+4,Tel Aviv,-1,N/A,-1,-1
+5,Beer Sheva,-1,N/A,-1,-1
+6,Tel Aviv,-1,N/A,-1,-1
+7,Haifa,301,Haifa,4,0
+8,Tel Aviv,-1,N/A,-1,-1
+9,Jerusalem,-1,N/A,-1,-1
+10,Beer Sheva,-1,N/A,-1,-1

@@ -1,0 +1,18 @@
+id,city,desired_rooms,max_price,allow_other_cities
+101,Haifa,3,1500000,1
+102,Tel Aviv,2,2500000,0
+103,Jerusalem,4,2100000,1
+104,Haifa,5,1800000,1
+105,Ashdod,3,1200000,1
+106,Tel Aviv,3,1400000,0
+107,Ramat Gan,2,1300000,1
+108,Netanya,4,1700000,1
+109,Jerusalem,3,1600000,0
+110,Herzliya,2,1900000,1
+111,Petah Tikva,3,1550000,1
+BADLINE
+112,UnknownCity,3,1800000,1
+113,Haifa,three,1500000,1
+114,Tel Aviv,2,notanumber,1
+115,Jerusalem,4,2000000,2
+,,,,
