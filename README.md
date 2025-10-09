@@ -73,5 +73,53 @@ This mode visualizes how timing and concurrency affect fairness.
 
 ## Outputs
 - **`summary.csv`** – list of allocated candidates per city, with fairness notes.  
-- **`lo**
+- **`log.txt`** – chronological event log (used for auditing or replay).  
+- **Console Visualization** – color-coded interface that shows the progress of each stage (lottery, allocation, result export).  
 
+---
+
+## Testing & Validation
+- Verified against real housing-lottery logic from Israeli Ministry of Housing sample datasets.  
+- Cross-tested with edge cases: empty cities, overflowed capacities, identical scores, and tie-breaking scenarios.  
+- Deterministic randomness: seeded RNG for reproducible runs.  
+
+---
+## 🖥️ User Interface & Simulation Screens  
+
+**Opening Interface**  
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/dc4e1615-8015-484d-a282-ff8967769819"
+       alt="FairHousingSim Opening Interface"
+       width="650">
+</p>
+
+---
+
+**Queue Management**  
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ce413bdd-6c44-4f8d-8ced-1b19aebc35be"
+       alt="FairHousingSim Queue Management"
+       width="650">
+</p>
+
+---
+
+**Statistical Summary**  
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1a7f92bb-2775-4f15-bb17-2149fffa2fcf"
+       alt="FairHousingSim Statistics"
+       width="650">
+</p>
+
+## Build
+```bash
+gcc -O2 -std=c11 -o FairHousingSim \
+    main.c candidate.c apartment.c range.c lottery.c simulation.c utils.c filemaker.c
+
+    ---
+
+## Author  
+**Vita Nayman**  
+Computer Science B.Sc. student @ HIT  
+
+[LinkedIn](https://www.linkedin.com/in/vita-nayman-0068a0362/) • [GitHub](https://github.com/lavitadolcee)
