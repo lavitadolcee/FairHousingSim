@@ -91,17 +91,10 @@ gcc -O2 -std=c11 -o FairHousingSim \
 gcc -O2 -std=c11 -o FairHousingSim \
     main.c candidate.c apartment.c range.c lottery.c simulation.c utils.c filemaker.c
 
-
-gcc**
-## User Interface & Simulation Screens
-
-Below are several screenshots from **FairHousingSim's console interface**,  
-showing the system's flow — from user initialization to queue management and performance statistics.  
-Each screen was designed to balance realism (based on Israel’s *Price for the Tenant* program) with clarity and data efficiency.
-
 ---
+##  User Interface & Simulation Screens  
 
-### Opening Interface  
+**Opening Interface**  
 <p align="center">
   <img src="https://github.com/user-attachments/assets/dc4e1615-8015-484d-a282-ff8967769819"
        alt="FairHousingSim Opening Interface"
@@ -110,7 +103,7 @@ Each screen was designed to balance realism (based on Israel’s *Price for the 
 
 ---
 
-### Queue Management  
+**Queue Management**  
 <p align="center">
   <img src="https://github.com/user-attachments/assets/ce413bdd-6c44-4f8d-8ced-1b19aebc35be"
        alt="FairHousingSim Queue Management"
@@ -119,7 +112,7 @@ Each screen was designed to balance realism (based on Israel’s *Price for the 
 
 ---
 
-### Statistical Summary  
+**Statistical Summary**  
 <p align="center">
   <img src="https://github.com/user-attachments/assets/1a7f92bb-2775-4f15-bb17-2149fffa2fcf"
        alt="FairHousingSim Statistics"
