@@ -110,6 +110,11 @@ This mode visualizes how timing and concurrency affect fairness.
        alt="FairHousingSim Statistics"
        width="650">
 </p>
+## Author  
+**Vita Nayman**  
+Computer Science B.Sc. student @ HIT  
+
+[LinkedIn](https://www.linkedin.com/in/vita-nayman-0068a0362/) • [GitHub](https://github.com/lavitadolcee)
 
 ## Build
 ```bash
@@ -117,9 +122,3 @@ gcc -O2 -std=c11 -o FairHousingSim \
     main.c candidate.c apartment.c range.c lottery.c simulation.c utils.c filemaker.c
 
     ---
-
-## Author  
-**Vita Nayman**  
-Computer Science B.Sc. student @ HIT  
-
-[LinkedIn](https://www.linkedin.com/in/vita-nayman-0068a0362/) • [GitHub](https://github.com/lavitadolcee)
